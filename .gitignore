@@ -1,0 +1,91 @@
+
+# ==========================================
+# PROJECT ECHO - GITIGNORE
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and database backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Uploaded documents and private user data
+backend/uploads/
+uploads/
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# Vite cache
+.vite/
+
+# Frontend backup files
+frontend/src/*backup*
+frontend/src/*before-*
+frontend/src/*.before-*
+
+# Backend backup files
+backend/*backup*.py
+backend/*.backup.py
+backend/*.before-*.py
+backend/main-before-*.py
+
+# Root backup files
+PROJECT_ECHO_MAIN.py
+PROJECT-ECHO-BACKUP.zip
+frontend.zip
+*.zip
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Coverage and testing
+coverage/
+.nyc_output/

@@ -1,0 +1,330 @@
+
+/* Project Echo — Final Neural Memory Brain */
+
+.neural-final {
+  width: 100%;
+  margin: 16px 0 0;
+  overflow: hidden;
+  border: 1px solid rgba(115,145,210,.22);
+  border-radius: 18px;
+  background: #0b1020;
+  box-shadow: 0 18px 55px rgba(0,0,0,.2);
+}
+
+.neural-final-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px 17px;
+  background: linear-gradient(120deg,rgba(24,37,67,.95),rgba(12,19,38,.98));
+  border-bottom: 1px solid rgba(130,155,210,.14);
+}
+
+.neural-final-kicker {
+  color: #8daeff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  margin-bottom: 7px;
+}
+
+.neural-final-head h2 {
+  margin: 0;
+  color: #edf5ff;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -.45px;
+}
+
+.neural-final-head h2 span {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 7px;
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: rgba(137,112,255,.16);
+  color: #b9a9ff;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.neural-final-head p {
+  margin: 6px 0 0;
+  color: #98a6c0;
+  font-size: 12px;
+}
+
+.neural-final-live {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #72e8c7;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.neural-final-live i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #63e8bd;
+  box-shadow: 0 0 12px #63e8bd;
+}
+
+.neural-final-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  background: rgba(14,22,42,.96);
+  border-bottom: 1px solid rgba(130,155,210,.1);
+}
+
+.neural-final-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: min(360px,55%);
+  padding: 8px 11px;
+  border: 1px solid rgba(140,160,205,.2);
+  border-radius: 9px;
+  background: rgba(5,10,25,.55);
+  color: #91a4c9;
+}
+
+.neural-final-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #e8f0ff;
+  font: inherit;
+  font-size: 11px;
+}
+
+.neural-final-search input::placeholder {
+  color: #6f7d9a;
+}
+
+.neural-final-search button,
+.neural-final-selection button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #aab8d1;
+  cursor: pointer;
+}
+
+.neural-final-actions {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.neural-final-actions button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid rgba(140,160,205,.2);
+  border-radius: 8px;
+  background: rgba(28,42,70,.6);
+  color: #c5d2e8;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.neural-final-actions button:hover {
+  border-color: rgba(111,202,255,.55);
+  color: #fff;
+}
+
+.neural-final-search-status {
+  padding: 7px 17px;
+  background: rgba(71,92,153,.12);
+  color: #aebeff;
+  font-size: 10px;
+}
+
+.neural-final-stage {
+  position: relative;
+  width: 100%;
+  height: 650px;
+  min-height: 480px;
+  background:
+    radial-gradient(ellipse at 50% 48%,rgba(57,69,145,.18),transparent 52%),
+    #070b19;
+  cursor: grab;
+}
+
+.neural-final-stage:active {
+  cursor: grabbing;
+}
+
+.neural-final-stage canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+}
+
+.neural-final-empty {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 25px;
+  color: #9eacc7;
+  font-size: 13px;
+  text-align: center;
+}
+
+.neural-final-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 13px 18px;
+  border-top: 1px solid rgba(130,155,210,.13);
+  background: rgba(12,19,37,.95);
+}
+
+.neural-final-legend {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  color: #9eacc7;
+  font-size: 10px;
+}
+
+.neural-final-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.neural-final-legend i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.neural-final-legend .doc-dot {
+  background: #55e6ff;
+  box-shadow: 0 0 9px #55e6ff;
+}
+
+.neural-final-legend .concept-dot {
+  background: #b69cff;
+  box-shadow: 0 0 9px #b69cff;
+}
+
+.neural-final-legend .line-dot {
+  width: 15px;
+  height: 2px;
+  border-radius: 2px;
+  background: #54dfff;
+}
+
+.neural-final-stats {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #8291ad;
+  font-size: 10px;
+}
+
+.neural-final-stats b {
+  color: #d9e8ff;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.neural-final-selection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: linear-gradient(90deg,rgba(45,64,112,.32),rgba(29,38,73,.25));
+  border-top: 1px solid rgba(112,154,255,.18);
+}
+
+.neural-final-selection div {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.neural-final-selection span {
+  color: #8daeff;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.neural-final-selection strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #edf5ff;
+  font-size: 12px;
+}
+
+.neural-final-selection small {
+  color: #9aa9c5;
+  font-size: 10px;
+}
+
+.neural-final-hint {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 9px;
+  color: #73819d;
+  font-size: 9px;
+  background: #0a1020;
+}
+
+@media(max-width:700px) {
+  .neural-final-head {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .neural-final-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .neural-final-search {
+    width: auto;
+  }
+
+  .neural-final-actions {
+    justify-content: flex-end;
+  }
+
+  .neural-final-stage {
+    height: 480px;
+    min-height: 420px;
+  }
+
+  .neural-final-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .neural-final-head h2 {
+    font-size: 17px;
+  }
+}
